@@ -20,7 +20,7 @@ export default function Nav() {
 					<Link href="/">
 						<Image
 							className="rounded-[14px]"
-							src="/images/0x6A6471.svg"
+							src="/images/0x6A6471_santa.svg"
 							alt="0x6A6471 avatar"
 							width={40}
 							height={40}

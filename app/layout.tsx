@@ -41,7 +41,11 @@ export default function RootLayout({
 			<head>
 				<link href="https://fonts.cdnfonts.com/css/satoshi" rel="stylesheet" />
 			</head>
-			<body className="bg-gray-1000 text-gray-50">
+			<body className="isolate bg-gray-1000 text-gray-50">
+				<div
+					aria-hidden="true"
+					className="snow -z-10 pointer-events-none fixed inset-0 overflow-hidden"
+				/>
 				<Nav />
 
 				<main className="mx-auto mt-16 max-w-lg px-4 pb-28 sm:px-0">

@@ -72,3 +72,33 @@
     cursor: default;
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .snow {
+    mask-image: radial-gradient(ellipse 28rem 180%, #0005 20%, #000);
+  }
+
+  .snow::before,
+  .snow::after {
+    --tile: 360px;
+    content: "";
+    position: absolute;
+    inset: calc(-1 * var(--tile)) 0 0;
+    background: url("/images/snow.svg") repeat 0 0 / var(--tile);
+    opacity: 0.5;
+    animation: snowfall 16s linear infinite;
+  }
+
+  .snow::after {
+    --tile: 570px;
+    background-position: 140px 80px;
+    opacity: 0.85;
+    animation-duration: 11s;
+    animation-delay: -5s;
+  }
+
+  /* Move one full tile so the snowfall loops seamlessly. */
+  @keyframes snowfall {
+    to { translate: 0 var(--tile); }
+  }
+}

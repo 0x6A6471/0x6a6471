@@ -8,7 +8,7 @@ export default function HomePage() {
 			<div className="flex flex-col items-center space-y-4">
 				<Image
 					className="flex items-center justify-center rounded-3xl bg-gray-950/50"
-					src="images/0x6A6471.svg"
+					src="images/0x6A6471_santa.svg"
 					alt="0x6A6471"
 					width={100}
 					height={100}
